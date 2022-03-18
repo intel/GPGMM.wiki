@@ -1,7 +1,7 @@
 ### Recording through GPGMM
 
-1. Add `gpgmm_always_record = true` to ARGS.gn for per build recording OR per allocator record using the `ALLOCATOR_RECORD_FLAG_TRACE_EVENTS` flag.
-2. Open `chrome://tracing` then click load to the `gpgmm_event_trace.json` file.
+1. Use `gpgmm_always_record = true` in ARGS.gn to force recording per build OR specify `ALLOCATOR_RECORD_FLAGS` flags when creating the allocator.
+2. Navigate to `chrome://tracing`, click the load button, then select `gpgmm_event_trace.json` file to view.
 
 ### Recording system-wide on Windows OS
 
