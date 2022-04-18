@@ -1,6 +1,6 @@
 ## Overview
 
-GPGMM can provide detailed insights to application developers on how/where GPU memory usage was consumed as well provide feedback on the performance of allocation. When this isn't sufficient (eg. external fragmentation), additional OS tools can be used to get a full picture.
+GPGMM can provide more detailed insights to application developers on GPU memory usage as well provide feedback on the performance of allocation. When this isn't sufficient (ex. external fragmentation), additional OS tools can be used to get a more complete picture of bottlenecks.
 
 ## Profiling memory usage internal to GPGMM.
 
