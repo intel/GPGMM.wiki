@@ -1,9 +1,14 @@
-### Recording through GPGMM
+## Overview
 
-1. Use `gpgmm_always_record = true` in ARGS.gn to force recording per build OR specify `ALLOCATOR_RECORD_FLAGS` flags when creating the allocator.
-2. Navigate to `chrome://tracing`, click the load button, then select `gpgmm_event_trace.json` file to view.
+GPGMM can provide detailed insights to application developers on how/where GPU memory usage was consumed as well provide feedback on the performance of allocation. When this isn't sufficient (eg. external fragmentation), additional OS tools can be used to get a full picture.
 
-### Recording system-wide on Windows OS
+## Profiling memory usage internal to GPGMM.
+
+1. Specify `ALLOCATOR_RECORD_FLAGS` option when creating the allocator. 
+2. Run the app, where upon termination, a captured trace file will be dumped to the current working directory.
+2. Navigate to `chrome://tracing`, click the load button, then select the trace file to view.
+
+## Profiling OS-level GPU memory usage
 
 1. Install Windows Performance Toolkit (must be checked), a component of the [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/).
 2. Open `C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\perfcore.ini` in notepad.
