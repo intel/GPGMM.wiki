@@ -15,7 +15,7 @@ gpgmm_force_tracing = true
 ## WebGPU/Dawn
 ```sh
 > cd src\third_party\dawn
-> curl https://raw.githubusercontent.com/intel/GPGMM/main/patches/gpgmm_dawn.diff | git apply --ignore-space-change --ignore-whitespace
+> curl https://raw.githubusercontent.com/intel/GPGMM/main/.patches/dawn.diff | git apply --ignore-space-change --ignore-whitespace
 > git clone https://github.com/intel/gpgmm third_party\gpgmm
 ```
 
