@@ -1,4 +1,4 @@
-GPGMM occurs highly configurable allocators to assist in debugging OOM errors.
+GPGMM offers highly configurable allocators to assist in debugging OOM errors. 
 
 First, test to see if `E_OUTOFMEMORY` occurs when using driver-based allocation by specifying `ALLOCATOR_FLAG_ALWAYS_COMMITTED` flag in `CreateResourceAllocator`.
 
