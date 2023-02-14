@@ -9,7 +9,7 @@ If `E_OUTOFMEMORY`, proceed to next step. Otherwise, the issue is likely because
 
 Third, test to see if `E_OUTOFMEMORY` occurs when specifying a MemoryFragmentationLimit value of 1 in `CreateResourceAllocator`.
 
-If `E_OUTOFMEMORY`, proceed to next step. Otherwise, the issue is likely due to memory fragmentation: allocation sizes are larger then resource sizes due to alignment mismatches. Consider a different ALLOCATOR_ALGORITHM or ALLOCATION_FLAG_NEVER_SUBALLOCATE_MEMORY, if available.
+If `E_OUTOFMEMORY`, proceed to next step. Otherwise, the issue is likely due to memory fragmentation: allocation sizes are larger then resource sizes due to alignment mismatches. Consider a different `ALLOCATOR_ALGORITHM` or `ALLOCATION_FLAG_NEVER_SUBALLOCATE_MEMORY`, if available.
 
 Fourth, test to see if `E_OUTMEMORY` when `MemoryGrowthFactor=1`.
 
