@@ -7,7 +7,7 @@ Second, test to see if `E_OUTOFMEMORY` occurs when pooling is disabled by specif
 
 If `E_OUTOFMEMORY`, proceed to next step. Otherwise, the issue is likely because the application/workload is creating many resources of variable sizes that cannot benefit from pooling. The application/workload should consider call `ReleaseResourceHeaps` to release these unused heaps when the working set significantly changes or consider a different `PoolAlgorithm` and `PreferredResourceHeapSize` to limit the amount of the memory retained.
 
-Third, test to see if `E_OUTOFMEMORY` occurs when specifying a MemoryFragmentationLimit value of 1 in `CreateResourceAllocator`.
+Third, test to see if `E_OUTOFMEMORY` occurs when specifying a `MemoryFragmentationLimit` value of 1 in `CreateResourceAllocator`.
 
 If `E_OUTOFMEMORY`, proceed to next step. Otherwise, the issue is likely due to memory fragmentation: allocation sizes are larger then resource sizes due to alignment mismatches. Consider a different `ALLOCATOR_ALGORITHM` or `ALLOCATION_FLAG_NEVER_SUBALLOCATE_MEMORY`, if available.
 
