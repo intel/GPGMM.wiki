@@ -2,7 +2,7 @@ GPGMM offers highly configurable allocators to assist in debugging OOM errors.
 
 First, test to see if `E_OUTOFMEMORY` occurs when using driver-based allocation by specifying `ALLOCATOR_FLAG_ALWAYS_COMMITTED` flag in `CreateResourceAllocator`.
 
-If `E_OUTOFMEMORY`, the issue is likely over-commit by application/workload. Enable debugging by specifying `MinLogLevel` of `D3D12_MESSAGE_SEVERITY_MESSAGE` then check for resource allocation alignments warnings or consider `ALLOCATION_FLAG_ALLOW_SUBALLOCATE_WITHIN_RESOURCE`.
+If `E_OUTOFMEMORY`, the issue is likely over-commit by application/workload. Enable debugging by specifying `MinLogLevel` of `D3D12_MESSAGE_SEVERITY_MESSAGE` then check for resource allocation alignments warnings or consider `ALLOCATION_FLAG_ALLOW_SUBALLOCATE_WITHIN_RESOURCE`. See https://github.com/intel/GPGMM/wiki/Profiling-allocator-GPU-memory-usage-with-GPGMM for more insights.
 Otherwise, proceed to next step.
 
 Second, test to see if `E_OUTOFMEMORY` occurs when pooling is disabled by specifying `ALLOCATOR_FLAG_ALWAYS_ON_DEMAND` flag in `CreateResourceAllocator`.
