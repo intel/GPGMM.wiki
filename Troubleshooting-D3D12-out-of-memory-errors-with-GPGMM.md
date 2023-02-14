@@ -1,6 +1,6 @@
 First, test to see if `E_OUTOFMEMORY` occurs when using driver-based allocation by specifying `ALLOCATOR_FLAG_ALWAYS_COMMITTED` flag in `CreateResourceAllocator`.
 
-If `E_OUTOFMEMORY`, the issue is likely over-commit by application/workload. Enable debugging and check resource allocation alignments or consider ALLOCATION_FLAG_ALLOW_SUBALLOCATE_WITHIN_RESOURCE.
+If `E_OUTOFMEMORY`, the issue is likely over-commit by application/workload. Enable debugging by specifying MinLogLevel of `D3D12_MESSAGE_SEVERITY_MESSAGE` and check for resource allocation alignments warnings or consider `ALLOCATION_FLAG_ALLOW_SUBALLOCATE_WITHIN_RESOURCE`.
 Otherwise, proceed to next step.
 
 Second, test to see if E_OUTOFMEMORY occurs by disabling pooling by specifying `ALLOCATOR_FLAG_ALWAYS_ON_DEMAND` flag in `CreateResourceAllocator`.
